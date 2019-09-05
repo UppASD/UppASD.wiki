@@ -21,8 +21,9 @@ The program evolves the equations of motion for atomic magnetic moments
 in a solid. These take the form of the Landau-Lifshitz-Gilbert (LLG)
 equation,
 
-$$\begin{aligned}
- \frac{d\mathbf{m}_i}{dt}=-\frac{\gamma}{1+\alpha^2} \mathbf{m}_i \times [\mathbf{B}_{i}+\mathbf{b}_{i}(t)]-\frac{\gamma}{m_i} \frac{\alpha}{1+\alpha^2} \mathbf{m}_i \times (\mathbf{m}_i \times [\mathbf{B}_{i}+\mathbf{b}_{i}(t)])\end{aligned}$$
+$\begin{aligned}
+ \frac{d\mathbf{m}_i}{dt}=-\frac{\gamma}{1+\alpha^2} \mathbf{m}_i \times [\mathbf{B}_{i}+\mathbf{b}_{i}(t)]-\frac{\gamma}{m_i} \frac{\alpha}{1+\alpha^2} \mathbf{m}_i \times (\mathbf{m}_i \times [\mathbf{B}_{i}+\mathbf{b}_{i}(t)])
+\end{aligned}$
 
 In this expression, $\gamma$ is the gyromagnetic ratio and
 $\mathbf{b}_{i}(t)$ is a stochastic magnetic field with a Gaussian
@@ -35,8 +36,9 @@ The effective field, $\mathbf{B}_i$, experienced by each atom
 $\textit{i}$ is given by the partial derivative of the Hamiltonian
 $\mathscr{H}$ with respect to the local magnetic moment $\mathbf{m}_i$.
 
-$$\begin{aligned}
-  \mathbf{B}_i=-\frac{ \partial \mathscr{H} }{ \partial \mathbf{m}_i } \end{aligned}$$
+$\begin{aligned}
+  \mathbf{B}_i=-\frac{ \partial \mathscr{H} }{ \partial \mathbf{m}_i } 
+\end{aligned}$
 
 where $\mathscr{H}$ is the spin Hamiltonian that takes all relevant
 interactions into account. Note that in the input files to UppASD, the
