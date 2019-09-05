@@ -6,10 +6,10 @@ This user guide describes the essential features of Uppsala Atomistic Spin Dynam
 
 The program evolves the equations of motion for atomic magnetic moments in a solid. These take the form of the Landau-Lifshitz-Gilbert (LLG) equation,
 
-<math display="block">\begin{aligned}
- \frac{d\mathbf{m}_i}{dt}=-\frac{\gamma}{1+\alpha^2} \mathbf{m}_i \times [\mathbf{B}_{i}+\mathbf{b}_{i}(t)]-\frac{\gamma}{m_i} \frac{\alpha}{1+\alpha^2} \mathbf{m}_i \times (\mathbf{m}_i \times [\mathbf{B}_{i}+\mathbf{b}_{i}(t)])\end{aligned}</math>
+\begin{aligned}
+ \frac{d\mathbf{m}_i}{dt}=-\frac{\gamma}{1+\alpha^2} \mathbf{m}_i \times [\mathbf{B}_{i}+\mathbf{b}_{i}(t)]-\frac{\gamma}{m_i} \frac{\alpha}{1+\alpha^2} \mathbf{m}_i \times (\mathbf{m}_i \times [\mathbf{B}_{i}+\mathbf{b}_{i}(t)])\end{aligned}
 
-In this expression, <math display="inline">\gamma</math> is the gyromagnetic ratio and <math display="inline">\mathbf{b}_{i}(t)</math> is a stochastic magnetic field with a Gaussian distribution, the magnitude of which is related to the damping parameter <math display="inline">\alpha</math>, which eventually brings the system into thermal equilibrium. The typical time step for solving the differential equations is <math display="inline">\Delta t=0.1</math> femtoseconds, ''i.e.'' 10<math display="inline">^{-16}</math> seconds.
+In this expression, $\gamma$ is the gyromagnetic ratio and <math display="inline">\mathbf{b}_{i}(t)</math> is a stochastic magnetic field with a Gaussian distribution, the magnitude of which is related to the damping parameter <math display="inline">\alpha</math>, which eventually brings the system into thermal equilibrium. The typical time step for solving the differential equations is <math display="inline">\Delta t=0.1</math> femtoseconds, ''i.e.'' 10<math display="inline">^{-16}</math> seconds.
 
 The effective field, <math display="inline">\mathbf{B}_i</math>, experienced by each atom <math display="inline">\textit{i}</math> is given by the partial derivative of the Hamiltonian <math display="inline">\mathscr{H}</math> with respect to the local magnetic moment <math display="inline">\mathbf{m}_i</math>.
 
