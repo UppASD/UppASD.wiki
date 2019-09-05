@@ -9,7 +9,8 @@ The program evolves the equations of motion for atomic magnetic moments in a sol
 
 <math display="block">\begin{aligned}
  \frac{d\mathbf{m}_i}{dt}=-\frac{\gamma}{1+\alpha^2} \mathbf{m}_i \times [\mathbf{B}_{i}+\mathbf{b}_{i}(t)]-\frac{\gamma}{m_i} \frac{\alpha}{1+\alpha^2} \mathbf{m}_i \times (\mathbf{m}_i \times [\mathbf{B}_{i}+\mathbf{b}_{i}(t)])
-% \end{aligned}</math>
+% 
+\end{aligned}</math>
 
 In this expression, <math display="inline">\gamma</math> is the gyromagnetic ratio and <math display="inline">\mathbf{b}_{i}(t)</math> is a stochastic magnetic field with a Gaussian distribution, the magnitude of which is related to the damping parameter <math display="inline">\alpha</math>, which eventually brings the system into thermal equilibrium. The typical time step for solving the differential equations is <math display="inline">\Delta t=0.1</math> femtoseconds, ''i.e.'' 10<math display="inline">^{-16}</math> seconds.
 
@@ -17,14 +18,16 @@ The effective field, <math display="inline">\mathbf{B}_i</math>, experienced by 
 
 <math display="block">\begin{aligned}
   \mathbf{B}_i=-\frac{ \partial \mathscr{H} }{ \partial \mathbf{m}_i } 
-  %\end{aligned}</math>
+  %
+\end{aligned}</math>
 
 where <math display="inline">\mathscr{H}</math> is the spin Hamiltonian that takes all relevant interactions into account. Note that in the input files to UppASD, the convention is that it is the unit vectors <math display="inline">\mathbf{e}_i=\frac{\mathbf{m}_i}{m_i}</math> that enter the Hamiltonian. This is consistent with most electronic structure codes that outputs <math display="inline">J_{ij}</math> and other exchange interactions but care should be taken since in many other models found in the litterature, the Hamiltonian depends explicitly of <math display="inline">\mathbf{m}_i</math> instead.
 
 <math display="block">\begin{aligned}
 %  \mathscr{H}=-\frac{1}{2}\sum_{i\neq j}J_{ij}\mathbf{e}_i\cdot\mathbf{e}_j
 \mathscr{H}=-\sum_{i,j} J_{ij}\mathbf{e}_i \cdot \mathbf{e}_j - \sum_{i,j} \mathbf{D}_{ij}\mathbf{e}_i \times \mathbf{e}_j-\sum_i K_i (\hat{\mathbf{e}}_i \cdot \mathbf{e}_i^K)^2-\sum_i \mathbf{B}^{ext}\cdot\mathbf{e}_i  + \ldots 
-%\end{aligned}</math>
+%
+\end{aligned}</math>
 
 The most important contribution to the Hamiltonian is typically given by the Heisenberg exchange Hamiltonian, given by the first term in Eqn. [[#eq:exchange|[eq:exchange]]]. There, <math display="inline">i</math> and <math display="inline">j</math> are atomic indices, and <math display="inline">J_{ij}</math> is the strength of the exchange interaction. These exchange interactions can be obtained from first-principles calculations, or alternatively even inferred from experiments. It is also possible (and in many cases even essential) to include other terms to the Hamiltonian, including Dzyaloshinskii-Moriya exchange, magnetic anisotropies and external magnetic fields, as are also exemplified in Eqn. [[#eq:exchange|[eq:exchange]]]. There are currently several other interactions available in the UppASD code and additional interactions can be implemented quite straightforwardly. Please note that the format of the Hamiltonian can be defined differently regarding prefactors, inclusion of moment magnitudes, summation convention and more. The input format in UppASD is conformal with most commonly used electronic structure codes that have the capability of calculating <math display="inline">J_{ij}</math> (and sometimes <math display="inline">\mathbf{D}_{ij}</math>, i.e. following the same convention of the Heisenberg Hamiltonian as Liechtenstein <span>''et al.''</span> .
 
