@@ -76,7 +76,7 @@ conda install -c qt5 pyqt5
 This will generate a virtual environment named `ASD_GUI_env` which can be activated or deactivated to run the GUI.
 
 ---
-(C) 2008-2018 [UppASD group][2]
+(C) 2008-2019 [UppASD group][2]
 
 [1]:https://global.oup.com/academic/product/atomistic-spin-dynamics-9780198788669
 [2]:http://www.physics.uu.se/research/materials-theory/ongoing-research/uppasd/
@@ -95,4 +95,4 @@ This will generate a virtual environment named `ASD_GUI_env` which can be activa
 [15]:https://www.nature.com/articles/ncomms5815
 
 
-[UppASDmanual.pdf](https://gitlab.com/UppASD/UppASD/wikis/uploads/b440278c5a1b22fdff305a611ca55cd4/UppASDmanual)
+[UppASDmanual.pdf](https://github.com/UppASD/UppASD/releases/download/trr80/UppASDmanual.pdf)
